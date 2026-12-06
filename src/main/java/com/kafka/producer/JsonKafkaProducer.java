@@ -39,6 +39,7 @@ public class JsonKafkaProducer {
 									.build();
 		kafkaTemplate.send(message);
 		log.info(kafkaTemplate.toString());
+  log.info("Message successfully sent to topic={}",kafkaTopicName);
 		log.info(String.format("Message sent -> %s", data));
 	}
 }
